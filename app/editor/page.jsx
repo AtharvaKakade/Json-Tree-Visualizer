@@ -1,10 +1,12 @@
+'use client'
+
 import React, { useState, useRef, useCallback } from 'react'
 import { toPng } from 'html-to-image'
-import JsonInput from '../components/JsonInput.jsx'
-import TreeVisualizer from '../components/TreeVisualizer.jsx'
-import SearchBar from '../components/SearchBar.jsx'
-import ThemeToggle from '../components/ThemeToggle.jsx'
-import { buildFlowFromJson } from '../utils/jsonToNodes.js'
+import JsonInput from '../../src/components/JsonInput.jsx'
+import TreeVisualizer from '../../src/components/TreeVisualizer.jsx'
+import SearchBar from '../../src/components/SearchBar.jsx'
+import ThemeToggle from '../../src/components/ThemeToggle.jsx'
+import { buildFlowFromJson } from '../../src/utils/jsonToNodes.js'
 
 /**
  * Editor page: JSON input, visualization, search, and export controls.
@@ -138,5 +140,4 @@ export default function EditorPage() {
     </div>
   )
 }
-
 

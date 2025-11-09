@@ -16,7 +16,11 @@ pnpm-lock.yaml
 .tmp/
 .temp/
 
-# Vite / Cache
+# Next.js
+/.next/
+/out/
+
+# Vite / Cache (legacy)
 .vite/
 .cache/
 

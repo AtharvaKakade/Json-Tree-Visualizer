@@ -1,3 +1,5 @@
+'use client'
+
 import React, { useCallback, useEffect } from 'react'
 import ReactFlow, { Background, Controls, MiniMap, useReactFlow, ReactFlowProvider, MarkerType, Handle, Position } from 'reactflow'
 import 'reactflow/dist/style.css'

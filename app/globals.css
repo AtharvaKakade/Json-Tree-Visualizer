@@ -1,10 +1,14 @@
-@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
 :root {
   color-scheme: light dark;
 }
 
-html, body, #root { height: 100%; }
+html, body {
+  height: 100%;
+}
 
 /* THEME VARIABLES */
 :root[data-theme="light"] {
@@ -81,5 +85,4 @@ html, body, #root { height: 100%; }
 
 /* Scrollbar styling - Firefox */
 * { scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track); scrollbar-width: thin; }
-
 

@@ -1,5 +1,7 @@
+'use client'
+
 import React, { useEffect, useState } from 'react'
-import { useNavigate } from 'react-router-dom'
+import { useRouter } from 'next/navigation'
 import { motion } from 'framer-motion'
 
 /**
@@ -7,7 +9,7 @@ import { motion } from 'framer-motion'
  * This file is self-contained and does not rely on external theme context.
  */
 export default function LandingPage() {
-  const navigate = useNavigate()
+  const router = useRouter()
   const [theme, setTheme] = useState('light')
 
   /** Initialize theme from storage or system and set data-theme on <html>. */
@@ -109,7 +111,7 @@ export default function LandingPage() {
           <motion.button
             whileHover={{ scale: 1.03 }}
             whileTap={{ scale: 0.98 }}
-            onClick={() => navigate('/editor')}
+            onClick={() => router.push('/editor')}
             className="group relative inline-flex items-center gap-2 rounded-xl px-6 py-3 text-white"
             style={{ background: 'linear-gradient(135deg,#4f46e5 0%, #7c3aed 100%)' }}
           >
@@ -137,5 +139,4 @@ export default function LandingPage() {
     </div>
   )
 }
-
 

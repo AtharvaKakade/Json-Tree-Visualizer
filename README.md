@@ -1,6 +1,8 @@
-# 🌳 JSON Tree Visualizer
+# 🌳 JSON Tree Visualizer v2.0
 
 A fast, modern web application for turning raw **JSON into an interactive, explorable tree visualization**. Built to make complex data structures simple and navigable, this tool is ideal for debugging unfamiliar APIs or understanding deep payloads.
+
+**Version 2.0** - Now powered by **Next.js 14** with App Router for improved performance, SEO, and developer experience.
 
 This project was developed as part of the **APIWiz Frontend SDE (I/II/III) Role Assessment**, focusing on translating a technical problem statement into a clean, intuitive, and technically sound solution.
 
@@ -54,12 +56,15 @@ Build an interactive **JSON Tree Visualizer** that allows users to visualize JSO
 
 ## 🛠 Tech Stack
 
-* **Frontend:** **React** + **Vite**
-* **Styling:** **Tailwind CSS**
-* **Graphing:** **React Flow**
-* **Animation:** **Framer Motion** (for subtle UI transitions)
-* **Export:** `html-to-image` (for PNG export)
-* **Routing:** **React Router** (used for potential future expansion like `/editor`)
+* **Framework:** **Next.js 14** (App Router) - Server-side rendering, optimized performance, and file-based routing
+* **Frontend:** **React 18** - Modern React with hooks and functional components
+* **Styling:** **Tailwind CSS** - Utility-first CSS framework
+* **Graphing:** **React Flow** - Interactive node-based graph visualization
+* **Animation:** **Framer Motion** - Smooth UI transitions and animations
+* **Export:** `html-to-image` - PNG export functionality
+* **Routing:** **Next.js App Router** - File-based routing system
+
+> **🚀 Migration Note:** This is **Version 2.0**, migrated from React + Vite to **Next.js 14** for enhanced performance, better SEO, and improved developer experience.
 
 ---
 
@@ -80,7 +85,7 @@ Build an interactive **JSON Tree Visualizer** that allows users to visualize JSO
     ```bash
     npm run dev
     ```
-    Open `http://localhost:5173` in your browser.
+    Open `http://localhost:3000` in your browser.
 
 ---
 
@@ -99,12 +104,16 @@ Build an interactive **JSON Tree Visualizer** that allows users to visualize JSO
 ## 🧩 Project Structure
 
 ```bash
+app/
+├── layout.jsx        # Root layout with metadata
+├── page.jsx          # Landing page (/)
+├── editor/
+│   └── page.jsx      # Editor page (/editor)
+└── globals.css       # Global styles and theme variables
+
 src/
-├── components/       # Reusable UI parts (Header, SearchBar, NodeInfo, etc.)
-├── pages/            # LandingPage and EditorPage
-├── context/          # Theme & App state context
-├── utils/            # JSON parsing, search logic, path utilities
-└── main.jsx          # Root entry point
+├── components/       # Reusable UI parts (JsonInput, SearchBar, TreeVisualizer, ThemeToggle)
+└── utils/            # JSON parsing, search logic, path utilities (jsonToNodes.js)
 ```
 ---
 
@@ -122,6 +131,22 @@ This project is licensed under the **MIT License**. See the `LICENSE` file for d
 
 ## 🧾 Submission Notes
 
+* **Version:** 2.0 (Next.js Migration)
 * **Submitted For:** APIWiz Frontend SDE Role Assessment
 * **Hosted On:** Vercel https://json-tree-visualizer-flame.vercel.app/
 * **Repository:** GitHub https://github.com/AtharvaKakade/Json-Tree-Visualizer
+
+---
+
+## 📝 Version History
+
+### v2.0 (Current)
+* ✨ Migrated from React + Vite to **Next.js 14** with App Router
+* 🚀 Improved performance with server-side rendering capabilities
+* 📦 Better code organization with Next.js file-based routing
+* 🔧 Enhanced developer experience with Next.js tooling
+
+### v1.0
+* Initial release with React + Vite
+* Core JSON visualization features
+* Theme support and export functionality
